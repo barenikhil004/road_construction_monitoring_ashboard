@@ -1,0 +1,1590 @@
+final List<Map<String, dynamic>> dummyProjectsJson = [
+  {
+    "id": "PROJ-001",
+    "name": "Grand Expressway Bypass Phase 1",
+    "district": "Central Capital District",
+    "authority": "National Highways Authority (NHAI)",
+    "contractor": "Larsen & Toubro (L&T)",
+    "budget": 145.5,
+    "roadLength": 42.8,
+    "startDate": "2024-01-15T00:00:00Z",
+    "endDate": "2026-06-30T00:00:00Z",
+    "completionPercentage": 78.5,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 80.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 30.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "12,500 Tons",
+        "usage": "Surface course paving",
+      },
+      {
+        "name": "Cement",
+        "quantity": "45,000 Bags",
+        "usage": "Drainage walls and bridges",
+      },
+      {
+        "name": "Reinforcing Steel",
+        "quantity": "1,200 Tons",
+        "usage": "Bridge structures and culverts",
+      },
+      {
+        "name": "Crushed Stone Aggregates",
+        "quantity": "85,000 Tons",
+        "usage": "Base and sub-base course",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-101",
+        "description": "Base course laying completed on section A4.",
+        "timestamp": "2026-07-15T10:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-102",
+        "description":
+            "Material quality inspection passed for aggregate batch.",
+        "timestamp": "2026-07-12T14:30:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-103",
+        "description": "Heavy rain caused 2 days suspension on Section C.",
+        "timestamp": "2026-07-08T09:15:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-002",
+    "name": "Coastal Highway Link Road",
+    "district": "Coastal Corridor District",
+    "authority": "State Public Works Department (PWD)",
+    "contractor": "Tata Projects",
+    "budget": 88.2,
+    "roadLength": 28.5,
+    "startDate": "2024-05-10T00:00:00Z",
+    "endDate": "2026-03-15T00:00:00Z",
+    "completionPercentage": 100.0,
+    "status": "completed",
+    "delayDays": 12,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "9,800 Tons",
+        "usage": "Surface course paving",
+      },
+      {
+        "name": "Cement",
+        "quantity": "32,000 Bags",
+        "usage": "Culverts & safety barriers",
+      },
+      {
+        "name": "Bitumen",
+        "quantity": "1,400 Barrels",
+        "usage": "Binder course coating",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-201",
+        "description": "Final road safety marks and signs installed.",
+        "timestamp": "2026-03-27T16:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-202",
+        "description":
+            "Project formally handed over to State Highway division.",
+        "timestamp": "2026-03-25T11:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-003",
+    "name": "Northern Border Security Route",
+    "district": "North District",
+    "authority": "Roads Organisation (BRO)",
+    "contractor": "Hindustan Construction Company (HCC)",
+    "budget": 210.0,
+    "roadLength": 115.0,
+    "startDate": "2023-03-01T00:00:00Z",
+    "endDate": "2025-12-31T00:00:00Z",
+    "completionPercentage": 82.0,
+    "status": "delayed",
+    "delayDays": 198,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 95.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 75.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 50.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Steel Girders",
+        "quantity": "5,500 Tons",
+        "usage": "High altitude bridge sections",
+      },
+      {
+        "name": "Cement",
+        "quantity": "110,000 Bags",
+        "usage": "Retaining walls and concrete bridges",
+      },
+      {"name": "Asphalt", "quantity": "25,000 Tons", "usage": "road overlay"},
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-301",
+        "description": "Landslide cleared on Mountain Pass B3.",
+        "timestamp": "2026-07-14T08:00:00Z",
+        "category": "Delay",
+      },
+      {
+        "id": "ACT-302",
+        "description": "Bridge girder structural integrity test completed.",
+        "timestamp": "2026-07-05T15:45:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-303",
+        "description":
+            "Project deadline extended by Ministry due to severe winter weather.",
+        "timestamp": "2025-12-15T12:00:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-004",
+    "name": "Metro City Circular Road System",
+    "district": "Central Capital District",
+    "authority": "Urban Development Authority (UDA)",
+    "contractor": "Afcons Infrastructure",
+    "budget": 175.0,
+    "roadLength": 18.2,
+    "startDate": "2024-09-01T00:00:00Z",
+    "endDate": "2026-11-30T00:00:00Z",
+    "completionPercentage": 45.2,
+    "status": "foundation",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 82.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 0.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Cement",
+        "quantity": "80,000 Bags",
+        "usage": "Elevated corridor pillars",
+      },
+      {
+        "name": "Reinforcing Steel",
+        "quantity": "4,200 Tons",
+        "usage": "Pillar cages and decking",
+      },
+      {
+        "name": "Ready-Mix Concrete",
+        "quantity": "15,000 CuM",
+        "usage": "Urban overpass foundation",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-401",
+        "description": "Pillar 45 concrete pouring completed.",
+        "timestamp": "2026-07-16T18:20:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-402",
+        "description": "Traffic diversion plan implemented successfully.",
+        "timestamp": "2026-07-02T06:00:00Z",
+        "category": "System",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-005",
+    "name": "Rural Connectivity Path (West)",
+    "district": "West District",
+    "authority": "Rural Road Development Agency (RRDA)",
+    "contractor": "Dilip Buildcon Ltd.",
+    "budget": 15.4,
+    "roadLength": 35.0,
+    "startDate": "2025-02-15T00:00:00Z",
+    "endDate": "2026-05-15T00:00:00Z",
+    "completionPercentage": 96.0,
+    "status": "finishing",
+    "delayDays": 60,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 88.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Gravel Subbase",
+        "quantity": "45,000 Tons",
+        "usage": "All-weather dirt road reinforcement",
+      },
+      {
+        "name": "Cement",
+        "quantity": "12,000 Bags",
+        "usage": "Water culverts and side drains",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-501",
+        "description": "Culvert construction completed on Section B.",
+        "timestamp": "2026-07-10T11:30:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-502",
+        "description":
+            "Delay in material delivery due to local logistics strike.",
+        "timestamp": "2026-05-10T09:00:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-006",
+    "name": "Capital Ring Road Express Highway",
+    "district": "Central Capital District",
+    "authority": "Expressway Infrastructure Corp (EIC)",
+    "contractor": "Larsen & Toubro (L&T)",
+    "budget": 340.0,
+    "roadLength": 60.0,
+    "startDate": "2025-06-01T00:00:00Z",
+    "endDate": "2027-12-31T00:00:00Z",
+    "completionPercentage": 22.8,
+    "status": "foundation",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 55.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 0.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Steel Piles",
+        "quantity": "8,000 Tons",
+        "usage": "Bridge foundation supports",
+      },
+      {
+        "name": "Cement",
+        "quantity": "150,000 Bags",
+        "usage": "Flyovers and underpasses",
+      },
+      {
+        "name": "Sand",
+        "quantity": "40,000 Tons",
+        "usage": "Concrete mixture base",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-601",
+        "description": "Soil bearing test completed for Sector 3 Flyover.",
+        "timestamp": "2026-07-11T13:15:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-602",
+        "description": "Excavation work initiated at interchanges 2 and 3.",
+        "timestamp": "2026-06-25T08:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-007",
+    "name": "North Hill Expressway Phase II",
+    "district": "North District",
+    "authority": "National Highways Authority (NHAI)",
+    "contractor": "Dilip Buildcon Ltd.",
+    "budget": 125.0,
+    "roadLength": 38.0,
+    "startDate": "2024-03-10T00:00:00Z",
+    "endDate": "2026-04-30T00:00:00Z",
+    "completionPercentage": 92.5,
+    "status": "finishing",
+    "delayDays": 78,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 98.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 72.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "11,200 Tons",
+        "usage": "Top paving overlay",
+      },
+      {
+        "name": "Steel Crash Barriers",
+        "quantity": "15,000 Units",
+        "usage": "Mountain curve guard rails",
+      },
+      {
+        "name": "Crushed Sand",
+        "quantity": "25,000 Tons",
+        "usage": "Base leveling",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-701",
+        "description": "Guard rail installation on Section 3 completed.",
+        "timestamp": "2026-07-13T10:45:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-702",
+        "description": "Asphalt surfacing delay due to tar plant maintenance.",
+        "timestamp": "2026-05-15T09:30:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-008",
+    "name": "Coastal Highway Expansion (East Corridor)",
+    "district": "East District",
+    "authority": "National Highways Authority (NHAI)",
+    "contractor": "GMR Infrastructure",
+    "budget": 190.0,
+    "roadLength": 56.4,
+    "startDate": "2024-08-01T00:00:00Z",
+    "endDate": "2026-10-31T00:00:00Z",
+    "completionPercentage": 61.2,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 55.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 10.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Cement",
+        "quantity": "65,000 Bags",
+        "usage": "Viaduct foundations",
+      },
+      {
+        "name": "Asphalt",
+        "quantity": "15,000 Tons",
+        "usage": "Carriageway laying",
+      },
+      {
+        "name": "Crushed Stones",
+        "quantity": "50,000 Tons",
+        "usage": "Sub-grade preparation",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-801",
+        "description": "Bridge deck concrete poured at River Crossing Alpha.",
+        "timestamp": "2026-07-14T17:30:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-802",
+        "description":
+            "Equipment breakdown on asphalt paver resolved in 1 day.",
+        "timestamp": "2026-07-09T08:30:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-009",
+    "name": "South Agro-Industrial Corridor",
+    "district": "South District",
+    "authority": "State Public Works Department (PWD)",
+    "contractor": "Dilip Buildcon Ltd.",
+    "budget": 95.0,
+    "roadLength": 45.0,
+    "startDate": "2023-11-01T00:00:00Z",
+    "endDate": "2025-10-31T00:00:00Z",
+    "completionPercentage": 100.0,
+    "status": "completed",
+    "delayDays": 45,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "14,000 Tons",
+        "usage": "Final heavy-duty grading",
+      },
+      {
+        "name": "Bitumen",
+        "quantity": "2,200 Barrels",
+        "usage": "Surface treatment sealer",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-901",
+        "description": "Final audit and structural checks passed.",
+        "timestamp": "2025-12-15T15:00:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-902",
+        "description": "Project ribbon cutting and inauguration by Governor.",
+        "timestamp": "2025-12-18T10:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-010",
+    "name": "Western District Inter-State Expressway",
+    "district": "West District",
+    "authority": "Expressway Infrastructure Corp (EIC)",
+    "contractor": "Tata Projects",
+    "budget": 290.0,
+    "roadLength": 82.5,
+    "startDate": "2024-02-15T00:00:00Z",
+    "endDate": "2026-08-31T00:00:00Z",
+    "completionPercentage": 89.0,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 95.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 62.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "22,000 Tons",
+        "usage": "Dual 3-lane pavement overlay",
+      },
+      {
+        "name": "Steel Reinforcement",
+        "quantity": "2,800 Tons",
+        "usage": "Interchange flyovers",
+      },
+      {
+        "name": "Solar LED Road Studs",
+        "quantity": "18,000 Units",
+        "usage": "Reflective night markings",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1001",
+        "description": "Asphalt layering complete on sections 1-4.",
+        "timestamp": "2026-07-16T12:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1002",
+        "description": "Toll plaza construction foundation inspection passed.",
+        "timestamp": "2026-07-06T14:00:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-011",
+    "name": "Capital Smart City Outer Ring Road",
+    "district": "Central Capital District",
+    "authority": "Urban Development Authority (UDA)",
+    "contractor": "Shapoorji Pallonji Group",
+    "budget": 160.0,
+    "roadLength": 24.5,
+    "startDate": "2025-01-10T00:00:00Z",
+    "endDate": "2026-12-31T00:00:00Z",
+    "completionPercentage": 52.0,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 45.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Cement",
+        "quantity": "70,000 Bags",
+        "usage": "Underpasses & retaining walls",
+      },
+      {
+        "name": "Aggregate Base",
+        "quantity": "50,000 Tons",
+        "usage": "Sub-grade leveler",
+      },
+      {
+        "name": "PVC Conduit Tubes",
+        "quantity": "12,000 Meters",
+        "usage": "Smart electrical & optical fiber channels",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1101",
+        "description":
+            "Smart conduit duct installation completed on section D.",
+        "timestamp": "2026-07-15T09:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1102",
+        "description":
+            "Utility survey clearance approved for Sector 9 crossway.",
+        "timestamp": "2026-07-04T10:00:00Z",
+        "category": "System",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-012",
+    "name": "North-East Rural Feeder Roads",
+    "district": "East District",
+    "authority": "Rural Road Development Agency (RRDA)",
+    "contractor": "Dilip Buildcon Ltd.",
+    "budget": 22.0,
+    "roadLength": 48.2,
+    "startDate": "2024-11-01T00:00:00Z",
+    "endDate": "2025-10-31T00:00:00Z",
+    "completionPercentage": 74.0,
+    "status": "delayed",
+    "delayDays": 260,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 98.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 68.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 30.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Gravel & Sand",
+        "quantity": "60,000 Tons",
+        "usage": "Sub-base filling",
+      },
+      {
+        "name": "Corrugated Steel Pipes",
+        "quantity": "400 Units",
+        "usage": "Culverts and river bypasses",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1201",
+        "description": "Local land dispute resolved for Section 8.",
+        "timestamp": "2026-07-13T14:00:00Z",
+        "category": "System",
+      },
+      {
+        "id": "ACT-1202",
+        "description": "Monsoon flooding washed away 2km sub-grade.",
+        "timestamp": "2025-08-15T08:00:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-013",
+    "name": "High Mountain Strategic Border Pass",
+    "district": "North District",
+    "authority": "Roads Organisation (BRO)",
+    "contractor": "Hindustan Construction Company (HCC)",
+    "budget": 140.0,
+    "roadLength": 52.0,
+    "startDate": "2024-04-01T00:00:00Z",
+    "endDate": "2026-11-30T00:00:00Z",
+    "completionPercentage": 58.5,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 88.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 45.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 10.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Precast Concrete Panels",
+        "quantity": "8,000 Units",
+        "usage": "Retaining walls in avalanche zones",
+      },
+      {
+        "name": "Steel Mesh Anchors",
+        "quantity": "4,500 Sets",
+        "usage": "Slope stabilization and rockfall protection",
+      },
+      {
+        "name": "Cement",
+        "quantity": "62,000 Bags",
+        "usage": "Trench drainage lining",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1301",
+        "description": "Snow clearance completed, full work resumed.",
+        "timestamp": "2026-06-20T07:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1302",
+        "description": "Safety inspection of rock anchors completed.",
+        "timestamp": "2026-07-14T11:00:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-014",
+    "name": "Port Logistics Highway Bypass",
+    "district": "Coastal Corridor District",
+    "authority": "National Highways Authority (NHAI)",
+    "contractor": "Larsen & Toubro (L&T)",
+    "budget": 215.0,
+    "roadLength": 44.0,
+    "startDate": "2024-06-01T00:00:00Z",
+    "endDate": "2026-05-31T00:00:00Z",
+    "completionPercentage": 99.0,
+    "status": "finishing",
+    "delayDays": 47,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 98.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt (Polymer Modified)",
+        "quantity": "18,000 Tons",
+        "usage": "Heavy axle load surface course",
+      },
+      {
+        "name": "Steel Rebars",
+        "quantity": "3,200 Tons",
+        "usage": "Flyovers and shipping terminal underpasses",
+      },
+      {
+        "name": "LED Street Poles",
+        "quantity": "1,800 Units",
+        "usage": "Highway lighting grid",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1401",
+        "description": "High-mast lighting tests passed on Junction 1.",
+        "timestamp": "2026-07-16T21:00:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-1402",
+        "description":
+            "Surface level grinding and texturing for wet weather grip.",
+        "timestamp": "2026-07-12T10:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-015",
+    "name": "Southern State Highway Link 25",
+    "district": "South District",
+    "authority": "State Public Works Department (PWD)",
+    "contractor": "GMR Infrastructure",
+    "budget": 65.5,
+    "roadLength": 32.0,
+    "startDate": "2025-03-01T00:00:00Z",
+    "endDate": "2026-09-30T00:00:00Z",
+    "completionPercentage": 60.5,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 55.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "6,500 Tons",
+        "usage": "Intermediate course",
+      },
+      {
+        "name": "Cement",
+        "quantity": "22,000 Bags",
+        "usage": "Bridge piers and drain channels",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1501",
+        "description": "Concrete deck slab casted for canal bridge.",
+        "timestamp": "2026-07-11T16:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1502",
+        "description": "Routine concrete compression testing passed.",
+        "timestamp": "2026-07-06T15:30:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-016",
+    "name": "District Headquarters Road Upgradation",
+    "district": "West District",
+    "authority": "State Public Works Department (PWD)",
+    "contractor": "Dilip Buildcon Ltd.",
+    "budget": 42.0,
+    "roadLength": 18.0,
+    "startDate": "2025-05-15T00:00:00Z",
+    "endDate": "2026-06-15T00:00:00Z",
+    "completionPercentage": 100.0,
+    "status": "completed",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "5,400 Tons",
+        "usage": "Resurfacing overlay",
+      },
+      {
+        "name": "Drainage Pipes",
+        "quantity": "3,500 Meters",
+        "usage": "Stormwater drainage system",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1601",
+        "description": "Final road safety marking complete.",
+        "timestamp": "2026-06-14T17:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1602",
+        "description": "Certificate of Completion issued by District Engineer.",
+        "timestamp": "2026-06-15T11:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-017",
+    "name": "Tribal Belt Connect (West Hill Section)",
+    "district": "West District",
+    "authority": "Rural Road Development Agency (RRDA)",
+    "contractor": "Shapoorji Pallonji Group",
+    "budget": 18.2,
+    "roadLength": 22.0,
+    "startDate": "2025-08-01T00:00:00Z",
+    "endDate": "2026-10-31T00:00:00Z",
+    "completionPercentage": 35.0,
+    "status": "foundation",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 72.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 0.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Stone Boulders",
+        "quantity": "30,000 Tons",
+        "usage": "Slope retention walls",
+      },
+      {
+        "name": "Soil Stabilizer",
+        "quantity": "5,000 Bags",
+        "usage": "Sub-grade chemical mixing",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1701",
+        "description": "Retaining wall excavation started on section 2.",
+        "timestamp": "2026-07-14T09:30:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1702",
+        "description": "Geotechnical soil test approved for hill slopes.",
+        "timestamp": "2026-07-08T13:00:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-018",
+    "name": "East Coast Highway Corridor Phase 4",
+    "district": "East District",
+    "authority": "Expressway Infrastructure Corp (EIC)",
+    "contractor": "Larsen & Toubro (L&T)",
+    "budget": 310.0,
+    "roadLength": 64.0,
+    "startDate": "2024-10-15T00:00:00Z",
+    "endDate": "2026-12-15T00:00:00Z",
+    "completionPercentage": 65.4,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 62.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 20.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "19,500 Tons",
+        "usage": "Heavy-duty dual carriageway",
+      },
+      {
+        "name": "Cement",
+        "quantity": "90,000 Bags",
+        "usage": "Pre-stressed concrete bridge girders",
+      },
+      {
+        "name": "Reinforcement Bars",
+        "quantity": "3,800 Tons",
+        "usage": "Bridge structure core",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1801",
+        "description": "Tensioning of girder cables completed on Bridge 2.",
+        "timestamp": "2026-07-15T15:30:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-1802",
+        "description":
+            "Quality assurance report on asphalt binder mix approved.",
+        "timestamp": "2026-07-10T12:00:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-019",
+    "name": "Rural Road Connectivity Project (South Sector)",
+    "district": "South District",
+    "authority": "Rural Road Development Agency (RRDA)",
+    "contractor": "Tata Projects",
+    "budget": 12.8,
+    "roadLength": 19.5,
+    "startDate": "2025-04-01T00:00:00Z",
+    "endDate": "2026-03-31T00:00:00Z",
+    "completionPercentage": 100.0,
+    "status": "completed",
+    "delayDays": 90,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Asphalt",
+        "quantity": "3,800 Tons",
+        "usage": "Single lane asphalt seal",
+      },
+      {
+        "name": "Stone Gravel",
+        "quantity": "15,000 Tons",
+        "usage": "Granular subbase",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-1901",
+        "description": "Final road alignment verified and approved.",
+        "timestamp": "2026-06-25T11:00:00Z",
+        "category": "Inspection",
+      },
+      {
+        "id": "ACT-1902",
+        "description": "Road open to light traffic.",
+        "timestamp": "2026-06-29T09:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-020",
+    "name": "Smart Transit Metro Corridor Main Street",
+    "district": "Central Capital District",
+    "authority": "Urban Development Authority (UDA)",
+    "contractor": "GMR Infrastructure",
+    "budget": 110.0,
+    "roadLength": 12.0,
+    "startDate": "2025-02-15T00:00:00Z",
+    "endDate": "2026-08-15T00:00:00Z",
+    "completionPercentage": 50.0,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 42.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "High Strength Cement",
+        "quantity": "40,000 Bags",
+        "usage": "Bus Rapid Transit concrete corridors",
+      },
+      {
+        "name": "Precast Drainage Drains",
+        "quantity": "8,000 Meters",
+        "usage": "Integrated curb gutters",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2001",
+        "description":
+            "Bus station foundation concrete poured at Central Mall.",
+        "timestamp": "2026-07-16T14:45:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-2002",
+        "description": "Water utility shifting finished by municipal board.",
+        "timestamp": "2026-07-03T10:00:00Z",
+        "category": "System",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-021",
+    "name": "Border Checkpost High-Load Highway",
+    "district": "North District",
+    "authority": "Roads Organisation (BRO)",
+    "contractor": "Larsen & Toubro (L&T)",
+    "budget": 115.0,
+    "roadLength": 32.5,
+    "startDate": "2024-07-01T00:00:00Z",
+    "endDate": "2026-06-30T00:00:00Z",
+    "completionPercentage": 91.5,
+    "status": "delayed",
+    "delayDays": 45,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 95.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 78.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Cement (Rigid Concrete)",
+        "quantity": "95,000 Bags",
+        "usage": "Heavy truck staging lanes",
+      },
+      {
+        "name": "Reinforcing Mesh",
+        "quantity": "2,200 Tons",
+        "usage": "Toll lane paving reinforcing",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2101",
+        "description": "Staging area concrete curing completes on Sector 2.",
+        "timestamp": "2026-07-14T11:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-2102",
+        "description":
+            "Delay due to customs area re-layout and building approvals.",
+        "timestamp": "2026-06-28T09:00:00Z",
+        "category": "Delay",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-022",
+    "name": "Industrial Hub Connecting Bypass",
+    "district": "East District",
+    "authority": "State Public Works Department (PWD)",
+    "contractor": "Afcons Infrastructure",
+    "budget": 78.4,
+    "roadLength": 26.8,
+    "startDate": "2025-04-10T00:00:00Z",
+    "endDate": "2026-10-31T00:00:00Z",
+    "completionPercentage": 40.0,
+    "status": "foundation",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 75.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 0.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Cement",
+        "quantity": "35,000 Bags",
+        "usage": "Culvert structures and subgrade reinforcement",
+      },
+      {
+        "name": "Crushed Gravel",
+        "quantity": "25,000 Tons",
+        "usage": "Sub-grade stabilizing layer",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2201",
+        "description": "Culvert foundation excavation approved on Sector 3.",
+        "timestamp": "2026-07-12T16:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-2202",
+        "description": "Soil compaction tests passed on section A.",
+        "timestamp": "2026-07-07T14:30:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-023",
+    "name": "North Hill Tunnel Link Road",
+    "district": "North District",
+    "authority": "Roads Organisation (BRO)",
+    "contractor": "Hindustan Construction Company (HCC)",
+    "budget": 245.0,
+    "roadLength": 15.6,
+    "startDate": "2024-01-10T00:00:00Z",
+    "endDate": "2026-09-15T00:00:00Z",
+    "completionPercentage": 86.5,
+    "status": "laying",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 82.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 55.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Concrete Spray (Shotcrete)",
+        "quantity": "24,000 Bags",
+        "usage": "Tunnel lining reinforcement",
+      },
+      {
+        "name": "Rock Bolts",
+        "quantity": "12,000 Units",
+        "usage": "Rock stabilizing bolts",
+      },
+      {
+        "name": "High-Mast Jet Fans",
+        "quantity": "16 Units",
+        "usage": "Tunnel ventilation grid",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2301",
+        "description": "Tunnel section 3 paving completed.",
+        "timestamp": "2026-07-16T11:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-2302",
+        "description": "Ventilation fan electrical integration test completed.",
+        "timestamp": "2026-07-09T14:00:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-024",
+    "name": "Coastal Expressway Access Interchange",
+    "district": "Coastal Corridor District",
+    "authority": "Expressway Infrastructure Corp (EIC)",
+    "contractor": "Tata Projects",
+    "budget": 135.0,
+    "roadLength": 18.0,
+    "startDate": "2025-07-01T00:00:00Z",
+    "endDate": "2027-06-30T00:00:00Z",
+    "completionPercentage": 15.0,
+    "status": "planning",
+    "delayDays": 0,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 82.0,
+        "isCompleted": false,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+      {"name": "Base Course Laying", "progress": 0.0, "isCompleted": false},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 0.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Soil Stabilizing Additives",
+        "quantity": "2,500 Tons",
+        "usage": "Swampy coastal subgrade pre-treatment",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2401",
+        "description": "Land acquisition clearance obtained for Section 1B.",
+        "timestamp": "2026-07-15T09:30:00Z",
+        "category": "System",
+      },
+      {
+        "id": "ACT-2402",
+        "description": "Detailed Design and Drainage Alignment Map finalized.",
+        "timestamp": "2026-06-30T16:00:00Z",
+        "category": "Milestone",
+      },
+    ],
+  },
+  {
+    "id": "PROJ-025",
+    "name": "Capital City Avenue Boulevard Restructuring",
+    "district": "Central Capital District",
+    "authority": "Urban Development Authority (UDA)",
+    "contractor": "Shapoorji Pallonji Group",
+    "budget": 55.0,
+    "roadLength": 9.8,
+    "startDate": "2025-10-01T00:00:00Z",
+    "endDate": "2026-05-31T00:00:00Z",
+    "completionPercentage": 94.0,
+    "status": "finishing",
+    "delayDays": 47,
+    "stages": [
+      {
+        "name": "Planning & Land Acquisition",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {
+        "name": "Earthworks & Foundation",
+        "progress": 100.0,
+        "isCompleted": true,
+      },
+      {"name": "Base Course Laying", "progress": 100.0, "isCompleted": true},
+      {
+        "name": "Asphalt Surfacing & Finishing",
+        "progress": 85.0,
+        "isCompleted": false,
+      },
+    ],
+    "materials": [
+      {
+        "name": "Stone Cobble Tiles",
+        "quantity": "45,000 SqM",
+        "usage": "Pedestrian footpaths & central plazas",
+      },
+      {
+        "name": "Asphalt (Fine Grade)",
+        "quantity": "3,400 Tons",
+        "usage": "Boulevard surface overlay",
+      },
+      {
+        "name": "Tree Saplings",
+        "quantity": "1,200 Trees",
+        "usage": "Boulevard median green belt",
+      },
+    ],
+    "recentActivities": [
+      {
+        "id": "ACT-2501",
+        "description":
+            "Tree plantation drive completed along Section C median.",
+        "timestamp": "2026-07-16T17:00:00Z",
+        "category": "Milestone",
+      },
+      {
+        "id": "ACT-2502",
+        "description": "Pedestrian zone paving quality test approved.",
+        "timestamp": "2026-07-11T13:30:00Z",
+        "category": "Inspection",
+      },
+    ],
+  },
+];
+
+final List<Map<String, dynamic>> dummyNotificationsJson = [
+  {
+    "id": "NOT-001",
+    "title": "Severe Delay Warning",
+    "message":
+        "Northern Border Security Route (PROJ-003) is delayed by 198 days due to mountain weather conditions.",
+    "timestamp": "2026-07-17T09:00:00Z",
+    "isRead": false,
+    "type": "delay",
+  },
+  {
+    "id": "NOT-002",
+    "title": "Project Completed",
+    "message":
+        "South Agro-Industrial Corridor (PROJ-009) has been successfully completed and open to traffic.",
+    "timestamp": "2026-07-16T15:30:00Z",
+    "isRead": false,
+    "type": "milestone",
+  },
+  {
+    "id": "NOT-003",
+    "title": "Inspection Passed",
+    "message":
+        "Capital Smart City Outer Ring Road (PROJ-011) passed asphalt quality check on Section A.",
+    "timestamp": "2026-07-15T11:20:00Z",
+    "isRead": true,
+    "type": "system",
+  },
+  {
+    "id": "NOT-004",
+    "title": "Budget Warning",
+    "message":
+        "Grand Expressway Bypass Phase 1 (PROJ-001) has consumed 88% of its allocated \$145.5M budget.",
+    "timestamp": "2026-07-14T08:15:00Z",
+    "isRead": false,
+    "type": "budget",
+  },
+  {
+    "id": "NOT-005",
+    "title": "Landslide Interruption",
+    "message":
+        "BRO reports landslide blockage on Section Mountain Pass B3 for Northern Border Security Route (PROJ-003).",
+    "timestamp": "2026-07-14T08:00:00Z",
+    "isRead": false,
+    "type": "delay",
+  },
+];
