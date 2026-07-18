@@ -74,7 +74,3 @@ lib/
 - **Fl_chart**: Charting and visualizations
 - **Printing**: PDF generation
 - **go_router**: Navigation
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
